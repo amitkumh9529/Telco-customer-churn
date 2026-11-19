@@ -1,0 +1,11 @@
+# Core
+fastapi
+uvicorn
+pydantic
+httpx
+python-dotenv
+rapidfuzz
+ngrok
+
+# Testing (if you choose to add tests)
+pytest
